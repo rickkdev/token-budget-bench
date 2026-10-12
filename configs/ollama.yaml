@@ -1,0 +1,6 @@
+provider: ollama
+base_url: http://localhost:11434
+model: llama3.2
+frontier_model: llama3.2
+strategies: [full, sliding, compression]
+repeats: 3

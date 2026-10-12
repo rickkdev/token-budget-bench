@@ -1,0 +1,11 @@
+provider: mock
+model: mock-small
+frontier_model: mock-frontier
+seed: 42
+repeats: 5
+budget_chars: 600
+strategies: [full, sliding, ast, semantic, routing, compression]
+# Hypothetical USD per million input/output tokens, not vendor prices.
+prices:
+  mock-small: [0.15, 0.60]
+  mock-frontier: [2.0, 8.0]

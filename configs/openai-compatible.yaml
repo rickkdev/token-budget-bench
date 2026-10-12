@@ -1,0 +1,8 @@
+# Local vLLM: start your own server separately. No server starts automatically.
+provider: vllm
+base_url: http://localhost:8000/v1
+model: your-local-model
+frontier_model: your-local-model
+strategies: [full, compression]
+repeats: 3
+# Add explicit prices to estimate USD; absent prices remain unknown.
