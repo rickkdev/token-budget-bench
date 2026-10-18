@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" role="img" aria-label="Total tokens by strategy">
+<rect width="800" height="360" fill="white"/>
+<text x="20" y="25" font-family="sans-serif">Total tokens • mock</text>
+<text x="20" y="68" font-family="sans-serif">full</text>
+<rect x="160" y="50" width="480.0" height="25" fill="#2563eb"/>
+<text x="650.0" y="68" font-family="sans-serif">12200</text>
+<text x="20" y="113" font-family="sans-serif">sliding</text>
+<rect x="160" y="95" width="132.59016393442624" height="25" fill="#2563eb"/>
+<text x="302.59016393442624" y="113" font-family="sans-serif">3370</text>
+<text x="20" y="158" font-family="sans-serif">ast</text>
+<rect x="160" y="140" width="80.06557377049181" height="25" fill="#2563eb"/>
+<text x="250.06557377049182" y="158" font-family="sans-serif">2035</text>
+<text x="20" y="203" font-family="sans-serif">semantic</text>
+<rect x="160" y="185" width="129.44262295081967" height="25" fill="#2563eb"/>
+<text x="299.44262295081967" y="203" font-family="sans-serif">3290</text>
+<text x="20" y="248" font-family="sans-serif">routing</text>
+<rect x="160" y="230" width="480.0" height="25" fill="#2563eb"/>
+<text x="650.0" y="248" font-family="sans-serif">12200</text>
+<text x="20" y="293" font-family="sans-serif">compression</text>
+<rect x="160" y="275" width="25.18032786885246" height="25" fill="#2563eb"/>
+<text x="195.18032786885246" y="293" font-family="sans-serif">640</text>
+</svg>
