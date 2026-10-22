@@ -177,3 +177,15 @@ def test_http_failure(monkeypatch):
     monkeypatch.setattr(httpx.Client, "post", post)
     result = run(Config(provider="openai", repeats=1, strategies=("full",)))
     assert aggregate(result)[0]["errors"] == 4
+
+
+def test_json_summary(tmp_path, monkeypatch):
+    result = tmp_path / "result.json"
+    result.write_text(json.dumps(run(Config(repeats=1))))
+    output = tmp_path / "summary.json"
+    monkeypatch.setattr("sys.argv", ["tbb", "report", str(result), "--format", "json", "-o", str(output)])
+    main()
+    rows = json.loads(output.read_text())
+    assert rows[0]["strategy"] == "full"
+    assert rows[0]["pass_rate"] == 1
+    assert rows[0]["total_tokens"] > 0

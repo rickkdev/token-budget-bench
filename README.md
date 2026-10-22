@@ -12,6 +12,7 @@ Requires Python 3.10+ and [uv](https://docs.astral.sh/uv/).
 uv sync --extra dev
 uv run tbb run configs/offline.yaml -o result.json
 uv run tbb report result.json -o report.md --chart chart.svg
+uv run tbb report result.json --format json -o summary.json
 uv run tbb compare docs/sample.json result.json
 uv run pytest
 ```
